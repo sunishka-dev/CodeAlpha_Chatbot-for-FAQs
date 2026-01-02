@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ Chatbot - Your Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <h1>FAQ Assistant</h1>
+                </div>
+                <div class="status">
+                    <span class="status-indicator"></span>
+                    <span>Online</span>
+                </div>
+            </div>
+            <p class="subtitle">Ask me anything about our services!</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- FAQ Categories Sidebar -->
+            <aside class="sidebar">
+                <h3><i class="fas fa-tags"></i> Categories</h3>
+                <div class="categories">
+                    {% for category in categories %}
+                    <button class="category-btn" data-category="{{ category }}">
+                        <i class="fas fa-folder"></i> {{ category }}
+                    </button>
+                    {% endfor %}
+                </div>
+                
+                <h3><i class="fas fa-star"></i> Popular Questions</h3>
+                <div class="quick-questions">
+                    <button class="quick-question">What are your opening hours?</button>
+                    <button class="quick-question">How can I contact support?</button>
+                    <button class="quick-question">What is your return policy?</button>
+                    <button class="quick-question">How do I track my order?</button>
+                </div>
+            </aside>
+
+            <!-- Chat Interface -->
+            <div class="chat-container">
+                <div class="chat-header">
+                    <div class="chat-info">
+                        <div class="bot-avatar">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div>
+                            <h3>FAQ Bot</h3>
+                            <p class="bot-description">Your personal assistant for frequently asked questions</p>
+                        </div>
+                    </div>
+                    <button class="clear-chat" title="Clear conversation">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+
+                <!-- Chat Messages Area -->
+                <div class="chat-messages" id="chatMessages">
+                    <!-- Welcome message -->
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p>Hello! 👋 I'm your FAQ assistant. I can help you with questions about our services, policies, and more. Try asking me something!</p>
+                        </div>
+                        <div class="message-time">Now</div>
+                    </div>
+                    
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p><strong>Quick Start:</strong></p>
+                            <div class="suggestions">
+                                <button class="suggestion-btn">What are opening hours?</button>
+                                <button class="suggestion-btn">How to contact support?</button>
+                                <button class="suggestion-btn">Return policy details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Typing Indicator (Hidden by default) -->
+                <div class="typing-indicator" id="typingIndicator">
+                    <div class="typing-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>FAQ Bot is typing...</span>
+                </div>
+
+                <!-- Chat Input Area -->
+                <div class="chat-input-area">
+                    <div class="input-container">
+                        <input type="text" 
+                               id="messageInput" 
+                               placeholder="Type your question here..." 
+                               autocomplete="off">
+                        <div class="input-actions">
+                            <button class="action-btn" title="Send message" id="sendButton">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                            <button class="action-btn" title="Voice input" id="voiceButton">
+                                <i class="fas fa-microphone"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="input-hint">
+                        <i class="fas fa-lightbulb"></i>
+                        Try asking about shipping, payments, or account settings
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ List Sidebar -->
+            <aside class="faq-sidebar">
+                <h3><i class="fas fa-question-circle"></i> All FAQs</h3>
+                <div class="faq-list" id="faqList">
+                    <!-- FAQs will be loaded here -->
+                </div>
+            </aside>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by NLP & Cosine Similarity | Confidence scores shown for transparency</p>
+            <div class="footer-links">
+                <a href="#" id="viewSource">View Source Code</a>
+                <a href="#" id="toggleTheme">Toggle Dark Mode</a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Confidence Score Modal -->
+    <div class="modal" id="confidenceModal">
+        <div class="modal-content">
+            <h3>Match Confidence</h3>
+            <div class="confidence-meter">
+                <div class="confidence-fill" id="confidenceFill"></div>
+            </div>
+            <p id="confidenceText">Your question was matched with 85% confidence</p>
+            <button class="modal-close" id="closeModal">Got it!</button>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+</html>

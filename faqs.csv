@@ -1,0 +1,32 @@
+question,answer
+What is Artificial Intelligence?,Artificial Intelligence is the simulation of human intelligence by machines.
+What is Machine Learning?,Machine Learning is a subset of AI that allows systems to learn from data.
+What is Deep Learning?,Deep Learning uses neural networks with multiple layers to learn complex patterns.
+What is Natural Language Processing?,Natural Language Processing enables machines to understand and process human language.
+What is Python?,Python is a high-level programming language widely used in AI and data science.
+What are the types of AI?,The main types of AI are Narrow AI, General AI, and Super AI.
+What is supervised learning?,Supervised learning uses labeled data to train machine learning models.
+What is unsupervised learning?,Unsupervised learning finds patterns in data without labeled outputs.
+What is reinforcement learning?,Reinforcement learning trains models using rewards and penalties.
+What is overfitting?,Overfitting occurs when a model performs well on training data but poorly on new data.
+What is underfitting?,Underfitting occurs when a model fails to capture patterns in the data.
+What is a neural network?,A neural network is a model inspired by the human brain consisting of interconnected neurons.
+What is a dataset?,A dataset is a collection of data used to train and test models.
+What is data preprocessing?,Data preprocessing involves cleaning and preparing raw data for modeling.
+What is feature engineering?,Feature engineering is the process of selecting and transforming input variables.
+What is TF-IDF?,TF-IDF is a technique that converts text into numerical vectors based on word importance.
+What is cosine similarity?,Cosine similarity measures how similar two vectors are.
+What is a chatbot?,A chatbot is a software application that simulates human conversation.
+What is computer vision?,Computer vision enables machines to interpret visual information.
+What is OpenCV?,OpenCV is an open-source library for computer vision applications.
+What is YOLO?,YOLO is a real-time object detection algorithm.
+What is object detection?,Object detection identifies and locates objects in images or videos.
+What is object tracking?,Object tracking follows detected objects across video frames.
+What is Streamlit?,Streamlit is a Python framework used to build data science web applications.
+What is NLP tokenization?,Tokenization is the process of splitting text into individual words or tokens.
+What are stopwords?,Stopwords are common words removed during text preprocessing.
+What is a vector?,A vector is a numerical representation of data.
+What is GitHub?,GitHub is a platform for hosting and managing code repositories.
+What is an API?,An API allows software applications to communicate with each other.
+What is cloud computing?,Cloud computing provides computing services over the internet.
+What is data science?,Data science involves extracting insights from data using statistics and algorithms.

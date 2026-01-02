@@ -1,0 +1,64 @@
+{
+    "faqs": [
+        {
+            "id": 1,
+            "question": "What are your opening hours?",
+            "answer": "We are open from 9 AM to 8 PM, Monday through Saturday. On Sundays, we're open from 10 AM to 6 PM.",
+            "category": "General"
+        },
+        {
+            "id": 2,
+            "question": "How can I contact customer support?",
+            "answer": "You can contact our customer support team at support@example.com or call us at +1-800-123-4567.",
+            "category": "Support"
+        },
+        {
+            "id": 3,
+            "question": "What is your return policy?",
+            "answer": "We accept returns within 30 days of purchase with the original receipt. Items must be unused and in original packaging.",
+            "category": "Policies"
+        },
+        {
+            "id": 4,
+            "question": "Do you offer international shipping?",
+            "answer": "Yes, we ship to over 50 countries worldwide. Shipping costs and delivery times vary by location.",
+            "category": "Shipping"
+        },
+        {
+            "id": 5,
+            "question": "How do I track my order?",
+            "answer": "Once your order ships, you'll receive a tracking number via email. You can use this to track your package on our website.",
+            "category": "Orders"
+        },
+        {
+            "id": 6,
+            "question": "What payment methods do you accept?",
+            "answer": "We accept Visa, MasterCard, American Express, PayPal, and Apple Pay.",
+            "category": "Payment"
+        },
+        {
+            "id": 7,
+            "question": "Can I cancel my order?",
+            "answer": "Orders can be cancelled within 24 hours of placement. After that, please contact our support team.",
+            "category": "Orders"
+        },
+        {
+            "id": 8,
+            "question": "Do you have a mobile app?",
+            "answer": "Yes! Our mobile app is available for both iOS and Android devices. You can download it from the App Store or Google Play.",
+            "category": "App"
+        },
+        {
+            "id": 9,
+            "question": "How do I reset my password?",
+            "answer": "Click 'Forgot Password' on the login page. Enter your email address and follow the instructions sent to your inbox.",
+            "category": "Account"
+        },
+        {
+            "id": 10,
+            "question": "What is your privacy policy?",
+            "answer": "We value your privacy. You can read our complete privacy policy on our website's privacy page.",
+            "category": "Policies"
+        }
+    ]
+}
